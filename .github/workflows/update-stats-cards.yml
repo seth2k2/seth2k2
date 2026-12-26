@@ -1,0 +1,58 @@
+name: Update stats cards
+
+on:
+  schedule:
+    - cron: '23 3 * * *' # Every day at 03:23 UTC (08:53 in Sri Lanka)
+  workflow_dispatch: # Lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write # To commit the generated cards to this repo
+
+concurrency:
+  group: update-stats-cards
+
+jobs:
+  update-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      # fail_on_error stops the run if GitHub's API has a problem,
+      # so the last good cards stay on the profile.
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=seth2k2&show_icons=true&theme=tokyonight
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: 'true'
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=seth2k2&theme=tokyonight
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: 'true'
+
+      - name: My GitHub Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=seth2k2&show_icons=true&locale=en&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight
+          path: profile/my-stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: 'true'
+
+      - name: Commit cards if they changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Update stats cards"
+          git pull --rebase
+          git push
