@@ -8,34 +8,20 @@
   </a>
 </div>
 
-| ![Seniru's github stats](https://github-readme-stats.vercel.app/api?username=seth2k2&show_icons=true&theme=tokyonight) | ![Seniru's GitHub Streak](https://streak-stats.demolab.com/?user=seth2k2&theme=tokyonight)|
+| ![Seniru's github stats](/profile/stats.svg) | ![Seniru's GitHub Streak](https://streak-stats.demolab.com/?user=seth2k2&theme=tokyonight)|
 | --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=seth2k2&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=seth2k2&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
+| ![Top Langs](/profile/top-langs.svg) | ![Github Stars](/profile/my-stats.svg) |
 
 <h3 align="left">Connect with me:</h3>
 
 <p>
-<a href="https://linkedin.com/in/seniru-epasinghe" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30"/>
-</a>
-<a href="https://kaggle.com/seniruepasinghe" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="30"/>
-</a>
-<a href="https://huggingface.co/seniruk" target="_blank">
-  <img src="https://cdn.simpleicons.org/huggingface" height="30"/>
-</a>
-<a href="https://medium.com/@senirukepasinghe" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" height="30"/>
-</a>
-<a href="https://twitter.com/epasingheseniru" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30"/>
-</a>
-<a href="https://instagram.com/seth__ke" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30"/>
-</a>
-<a href="mailto:senirukepasinghe@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail" height="30"/>
-</a>
+<a href="https://linkedin.com/in/seniru-epasinghe" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://kaggle.com/seniruepasinghe" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://huggingface.co/seniruk" target="_blank"><img src="https://cdn.simpleicons.org/huggingface" height="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://medium.com/@senirukepasinghe" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" height="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://twitter.com/epasingheseniru" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://instagram.com/seth__ke" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30"/></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:senirukepasinghe@gmail.com"><img src="https://cdn.simpleicons.org/gmail" height="30"/></a>
 </p>
 
 ---
